@@ -25,5 +25,13 @@ export default tseslint.config(
       ],
       "@typescript-eslint/no-unused-vars": "off",
     },
+  },
+  {
+    files: ["src/components/ui/**"],
+    rules: { "@typescript-eslint/no-empty-object-type": "off" },
+  },
+  {
+    files: ["tailwind.config.ts", "*.config.{js,ts}"],
+    rules: { "@typescript-eslint/no-require-imports": "off" },
   }
 );
