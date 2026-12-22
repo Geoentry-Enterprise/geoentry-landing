@@ -20,7 +20,7 @@ export default function Hero() {
         aria-hidden="true"
         style={{
           background:
-            "url('data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 1000 1000\'><defs><radialGradient id=\'a\' cx=\'50%\' cy=\'50%\' r=\'50%\'><stop offset=\'0%\' style=\'stop-color:rgba(255,255,255,0.1)\'/><stop offset=\'100%\' style=\'stop-color:rgba(255,255,255,0)\'/></radialGradient></defs><circle cx=\'200\' cy=\'200\' r=\'100\' fill=\'url(%23a)\'/><circle cx=\'800\' cy=\'300\' r=\'150\' fill=\'url(%23a)\'/><circle cx=\'400\' cy=\'700\' r=\'120\' fill=\'url(%23a)\'/></svg>') center/cover no-repeat",
+            "url('data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1000'><defs><radialGradient id='a' cx='50%' cy='50%' r='50%'><stop offset='0%' style='stop-color:rgba(255,255,255,0.1)'/><stop offset='100%' style='stop-color:rgba(255,255,255,0)'/></radialGradient></defs><circle cx='200' cy='200' r='100' fill='url(%23a)'/><circle cx='800' cy='300' r='150' fill='url(%23a)'/><circle cx='400' cy='700' r='120' fill='url(%23a)'/></svg>') center/cover no-repeat",
         }}
       />
 
