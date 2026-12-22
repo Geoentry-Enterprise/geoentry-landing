@@ -46,7 +46,7 @@ const Footer: React.FC = () => {
             <ul className="mt-4 space-y-2">
               <li className="text-gray-400">
                 <span className="block">Correo:</span>
-                <a href="mailto:info@techguard.com" className="hover:text-techguard-300">info@geoentry.com</a>
+                <a href="mailto:info@geoentry.com" className="hover:text-techguard-300">info@geoentry.com</a>
               </li>
               <li className="text-gray-400">
                 <span className="block">Teléfono:</span>
